@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="jeevan_portfolio.css">
+    <title>JEEVAN BASAPPA BAGI - Portfolio</title>
+</head>
+<body>
+  <header>
+      <div class="logo">JEEVAN BASAPPA BAGI</div>
+      <nav>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeButton">Dark Mode</button>
+  </header>
+  <main>
+      <section class="intro">
+        <img src="Jeevan_photo.jpeg" alt="Jeevan Basappa Bagi">
+          <div>
+            <h1>JEEVAN BASAPPA BAGI</h1>
+            <p class="tagline">
+              CS & AI student at Newton School of Technology.
+            </p>
+          </div>
+      </section>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I'm studying towards becoming an engineer, focused on CS and AI
+          at Newton School of Technology, 
+          I'm also interested in entrepreneurship and run a small
+          business called
+          <a href="https://buykopa.odoo.com" target="_blank">Kopa</a>.
+        </p>
+      </section>
+      <section id="skills">
+        <h2>Skills Exploring</h2>
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>JAVA</li>
+          <li>PYTHON</li>
+          <li>Problem Solving</li>
+          <li>Business Sense</li>
+        </ul>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+          <table>
+            <tr>
+              <th>Institution</th>
+              <th>Program</th>
+              <th>Years</th>
+            </tr>
+            <tr>
+              <td>Swargarani School</td>
+              <td>1st - 10th</td>
+              <td>2014 - 2024</td>
+            </tr>
+            <tr>
+              <td>ALLEN Career Institute</td>
+              <td>11th - 12th</td>
+              <td>2024 - 2026</td>
+            </tr>
+            <tr>
+              <td>Newton School of Technology</td>
+              <td>B.Tech, CS & Aiml</td>
+              <td>2026 - 2030</td>
+            </tr>
+            
+          </table>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+          <div class="project">
+            <img src="kopa_logo.jpg" alt="Kopa">
+              <div class="project-content">
+                <h3>Kopa</h3>
+                <p>Our own business, currently live and running.</p>
+                <a href="https://buykopa.odoo.com" target="_blank"> Visit site </a>
+          </div>
+          <div class="project">
+            <img src="detective.jpg" alt="The Digital Detective">
+              <div class="project-content">
+                <h3>The Digital Detective</h3>
+                <p>My Diwali independent learning assignment. I explored how a computer works, practised the Terminal, learned how an operating system manages files and programs, worked with number systems and text encoding, and used Git and GitHub to publish my work. Each mission has its own folder with notes, tables and evidence.</p>
+                <a href="https://github.com/jeevan1668/digital-detective-8507" target="_blank"> Visit site </a>
+          </div>
+        </div>
+      </section>
+      <section id="achievements">
+        <h2>Achievements</h2>
+        <ul class="achievements">
+          <li>Participated in Robo soccer.</li>
+          <li>Participated in Smart India Hackathon.</li>
+        </ul>
+      </section>
+      <section id="resume">
+        <h2>Resume</h2>
+        <p>Download my resume <a href="Jeevan_Basappa_Bagi_Resume.pdf" target="_blank">here</a>.</p>
+      </section>
+      <section id="contact">
+        <h2>Get in Touch</h2>
+        <form id="contactForm">
+          <input type="text" id="contactName" placeholder="Your name" required>
+          <input type="email" id="contactEmail" placeholder="Your email" required>
+            <textarea id="contactMessage" rows="4" placeholder="Your message" required>
+            </textarea>
+            <button type="submit">Send Message</button>
+            <p id="formMessage"></p>
+          </form>
+            <div class="contact-links">
+              <a href="tel:9845441668">Phone: 9845441668</a>
+              <a href="mailto:jeevanbagi@gmail.com">jeevanbagi@gmail.com</a>
+              <a href="https://www.linkedin.com/in/jeevan-basappa-bagi-987938430/" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+  </main>
+
+  <script>
+      let themeButton = document.getElementById("themeButton");
+      themeButton.onclick = function() {
+        document.body.classList.toggle("dark");
+        if (document.body.classList.contains("dark")) {
+          themeButton.innerText = "Light Mode";
+        } else {
+          themeButton.innerText = "Dark Mode";
+        }
+  };
+      document.getElementById("contactForm").onsubmit = function(event) {
+      event.preventDefault();
+      document.getElementById("formMessage").innerText =
+      "Thanks! Your message has been received.";
+      document.getElementById("contactForm").reset();
+  };
+  </script>
+</body>
+</html>
